@@ -1,0 +1,121 @@
+18:24:11.439 [main] DEBUG org.testng.log4testng.Logger.debug(Logger.java:82)oggger - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+18:24:12.639 [main] INFO  org.testng.log4testng.Logger.info(Logger.java:112)oggger - [TestNG] Running:
+  C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml
+
+18:24:13.144 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:45)oggger - *************** Creating User ************
+18:24:17.297 [main] INFO  api.test.UserTests.testPostUser(UserTests.java:51)oggger - *************** User is created ************
+18:24:17.317 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:58)oggger - *************** Reading user info ************
+18:24:18.892 [main] INFO  api.test.UserTests.testGetUserByName(UserTests.java:63)oggger - *************** User info is displayed ************
+18:24:18.903 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:70)oggger - *************** Updating User ************
+18:24:21.965 [main] INFO  api.test.UserTests.testUpdateUserByName(UserTests.java:88)oggger - ***************User Updated************
+18:24:21.977 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:95)oggger - *************** Deleting User ************
+18:24:23.430 [main] INFO  api.test.UserTests.testDeleteUserByName(UserTests.java:99)oggger - ***************User has been deleted.************
+18:29:31.379 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+18:29:31.738 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml
+
+18:29:32.199 [main] INFO  api.test.UserTests - ***************Creating User************
+18:29:35.893 [main] INFO  api.test.UserTests - ***************User is created************
+18:29:35.921 [main] INFO  api.test.UserTests - ***************Reading user info************
+18:29:37.560 [main] INFO  api.test.UserTests - ***************User info is displayed************
+18:29:37.570 [main] INFO  api.test.UserTests - ***************Updating User************
+18:29:40.735 [main] INFO  api.test.UserTests - ***************User Updated************
+18:29:40.745 [main] INFO  api.test.UserTests - ***************Deleting User************
+18:29:42.267 [main] INFO  api.test.UserTests - ***************User has been deleted.************
+18:31:23.754 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+18:31:23.997 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml
+
+18:31:24.414 [main] INFO  api.test.UserTests - ***************Creating User************
+18:31:27.812 [main] INFO  api.test.UserTests - ***************User is created************
+18:31:27.844 [main] INFO  api.test.UserTests - ***************Reading user info************
+18:31:29.474 [main] INFO  api.test.UserTests - ***************User info is displayed************
+18:31:29.479 [main] INFO  api.test.UserTests - ***************Updating User************
+18:31:32.656 [main] INFO  api.test.UserTests - ***************User Updated************
+18:31:32.663 [main] INFO  api.test.UserTests - ***************Deleting User************
+18:31:34.190 [main] INFO  api.test.UserTests - ***************User has been deleted.************
+17:43:59.271 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+17:43:59.555 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml
+
+17:44:00.003 [main] INFO  api.test.UserTests2 - ***************Creating User************
+17:44:03.297 [main] INFO  api.test.UserTests2 - ***************User is created************
+17:44:03.309 [main] INFO  api.test.UserTests2 - ***************Reading user info************
+17:44:04.583 [main] INFO  api.test.UserTests2 - ***************Updating User************
+17:44:05.781 [main] INFO  api.test.UserTests2 - ***************Deleting User************
+17:47:51.229 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\RAJATG~1\AppData\Local\Temp\testng-eclipse-1691126371\testng-customsuite.xml"
+17:47:51.444 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+17:47:51.447 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+17:47:51.449 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.449 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.449 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.449 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.450 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.450 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.455 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+17:47:51.465 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 10 ms.
+17:47:51.466 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.466 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.466 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.466 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.468 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.468 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.469 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.472 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.472 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.472 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.472 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.474 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.480 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 3 ms.
+17:47:51.482 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.482 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.483 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+17:47:51.483 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+17:47:51.489 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\Rajat Gupta\AppData\Local\Temp\testng-eclipse-1691126371\testng-customsuite.xml
+
+17:47:51.513 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 6 ms.
+17:47:51.762 [main] INFO  api.test.UserTests2 - ***************Creating User************
+17:47:54.794 [main] INFO  api.test.UserTests2 - ***************User is created************
+17:47:54.799 [main] INFO  api.test.UserTests2 - ***************Reading user info************
+17:47:56.004 [main] INFO  api.test.UserTests2 - ***************User info is displayed************
+17:47:56.008 [main] INFO  api.test.UserTests2 - ***************Updating User************
+17:47:59.141 [main] INFO  api.test.UserTests2 - ***************User Updated************
+17:47:59.149 [main] INFO  api.test.UserTests2 - ***************Deleting User************
+17:48:00.353 [main] INFO  api.test.UserTests2 - ***************User has been deleted.************
+17:48:00.471 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@546c30c2: 57 ms
+17:48:00.473 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@3b839f68: 1 ms
+17:48:00.479 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@34cfdd84: 5 ms
+17:48:00.483 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1ab502f6: 4 ms
+17:48:00.489 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@d1d85d0: 6 ms
+17:48:00.490 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@115a7e51: 0 ms
+18:03:50.518 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+18:03:52.266 [main] INFO  api.test.UserTests2 - ***************Creating User************
+18:03:55.564 [main] INFO  api.test.UserTests2 - ***************User is created************
+18:03:55.572 [main] INFO  api.test.UserTests2 - ***************Reading user info************
+18:03:57.199 [main] INFO  api.test.UserTests2 - ***************User info is displayed************
+18:03:57.204 [main] INFO  api.test.UserTests2 - ***************Updating User************
+18:04:00.017 [main] INFO  api.test.UserTests2 - ***************User Updated************
+18:04:00.022 [main] INFO  api.test.UserTests2 - ***************Deleting User************
+18:04:01.208 [main] INFO  api.test.UserTests2 - ***************User has been deleted.************
+18:30:13.976 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+18:30:14.599 [main] INFO  api.test.UserTests2 - ***************Creating User************
+18:30:17.584 [main] INFO  api.test.UserTests2 - ***************User is created************
+18:30:17.595 [main] INFO  api.test.UserTests2 - ***************Reading user info************
+18:30:18.831 [main] INFO  api.test.UserTests2 - ***************User info is displayed************
+18:30:18.836 [main] INFO  api.test.UserTests2 - ***************Updating User************
+18:30:21.279 [main] INFO  api.test.UserTests2 - ***************User Updated************
+18:30:21.281 [main] INFO  api.test.UserTests2 - ***************Deleting User************
+18:30:22.498 [main] INFO  api.test.UserTests2 - ***************User has been deleted.************
+11:05:56.439 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\Rajat Gupta\eclipse-workspace\PetStoreAutomationRestAssured\testng.xml"
+11:05:57.190 [main] INFO  api.test.UserTests2 - ***************Creating User************
+11:06:00.962 [main] INFO  api.test.UserTests2 - ***************User is created************
+11:06:00.979 [main] INFO  api.test.UserTests2 - ***************Reading user info************
+11:06:05.478 [main] INFO  api.test.UserTests2 - ***************User info is displayed************
+11:06:05.486 [main] INFO  api.test.UserTests2 - ***************Updating User************
+11:06:17.987 [main] INFO  api.test.UserTests2 - ***************User Updated************
+11:06:17.989 [main] INFO  api.test.UserTests2 - ***************Deleting User************
+11:06:19.456 [main] INFO  api.test.UserTests2 - ***************User has been deleted.************
